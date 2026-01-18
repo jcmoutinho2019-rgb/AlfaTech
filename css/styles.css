@@ -1,0 +1,602 @@
+/* ================= RESET & BASE ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #fff;
+  color: #233032;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ================= CONTAINER ================= */
+.container {
+  width: 1140px; /* Ajustado para um padrão moderno de desktop */
+  max-width: 90%;
+  margin: 0 auto;
+}
+
+/* ================= TOPO ================= */
+.topo {
+  background-color: #fff;
+  padding: 25px 0;
+}
+
+.topo-escuro {
+  background-color: #2f86d6;
+}
+
+.topo-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo img {
+  width: 50px;
+}
+
+.logo h1 {
+  font-size: 28px;
+  color: #233032;
+  line-height: 1;
+}
+
+.logo p {
+  font-size: 14px;
+  color: #2f86d6;
+}
+
+.topo-escuro .logo p {
+  color: #fff;
+}
+
+nav a {
+  margin-left: 25px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #233032;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.topo-escuro nav a {
+  color: #fff;
+}
+
+.topo-escuro nav a:hover {
+  color: #000;
+}
+
+nav a:hover {
+  color: #2f86d6;
+}
+
+/* ================= BANNER ================= */
+.banner {
+  background-color: #2f86d6;
+  padding: 100px 0;
+  color: #fff;
+}
+
+.banner-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+
+.banner-texto {
+  flex: 1;
+}
+
+.banner-texto p:first-child {
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+}
+
+.banner-texto h2 {
+  font-size: 36px;
+  font-weight: 800;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.banner-texto p:last-child {
+  font-size: 17px;
+  opacity: 0.9;
+}
+
+.banner img {
+  width: 500px;
+}
+
+/* ================= ANÚNCIOS ================= */
+.anuncio {
+  padding: 50px 0;
+}
+
+.anuncio-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.anuncio-escuro { background-color: #233032; }
+.anuncio-azul { background-color: #2f86d6; }
+
+.anuncio h3 {
+  font-size: 22px;
+  color: #fff;
+  margin-bottom: 5px;
+}
+
+.anuncio p {
+  font-size: 15px;
+  color: #ddd;
+}
+
+/* BOTÃO MELHORADO */
+.botao {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 35px;
+  background-color: #2f86d6;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 14px;
+  border-radius: 4px;
+  transition: transform 0.2s, background 0.3s;
+}
+
+.botao:hover {
+  transform: translateY(-3px);
+  filter: brightness(1.1);
+}
+
+.botao-escuro {
+  background-color: #1a1a1a;
+}
+
+.botao img {
+  width: 18px;
+}
+
+/* ================= INFORMAÇÕES ================= */
+.informacoes {
+  padding: 80px 0;
+  text-align: center;
+}
+
+.informacoes h2 {
+  font-size: 28px;
+  max-width: 700px;
+  margin: 0 auto 60px;
+}
+
+.informacoes h2 span { color: #2f86d6; }
+
+.info-cards {
+  display: flex;
+  gap: 30px;
+}
+
+.card {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.card img {
+  width: 85px;
+  margin-bottom: 25px;
+}
+
+.card h3 {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.card p {
+  font-size: 15px;
+  color: #666;
+  line-height: 1.6;
+}
+
+/* ================= TABELA DE PLANOS (HOME) ================= */
+.planos {
+  background-color: #f6f9fc;
+  padding: 100px 0;
+  text-align: center;
+}
+
+.planos h2 {
+  font-size: 28px;
+  margin-bottom: 50px;
+}
+
+.planos h2 span { color: #2f86d6; }
+
+.tabela-home {
+  display: flex;
+  background-color: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 15px 50px rgba(15, 114, 207, 0.658); /* Efeito de brilho do layout */
+}
+
+.plano {
+  flex: 1;
+  padding: 50px 20px;
+  border-right: 1px solid #f0f0f0;
+  transition: 0.3s;
+}
+
+.plano:last-child { border-right: none; }
+
+.plano:hover {
+  background-color: #fafafa;
+}
+
+.plano h3 {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.plano img {
+  width: 65px;
+  margin: 25px 0;
+}
+
+.plano small {
+  display: block;
+  font-size: 12px;
+  color: #999;
+  margin-bottom: 20px;
+}
+
+.plano ul {
+  list-style: none;
+}
+
+.plano li {
+  padding: 12px 0;
+  font-size: 14px;
+  color: #555;
+  border-bottom: 1px solid #dadce0;
+}
+
+.plano li:last-child { border-bottom: none; }
+
+/* ================= RODAPÉ ================= */
+.rodape {
+  padding: 80px 0 0;
+  text-align: center;
+}
+
+.rodape-marca {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.logo-rodape { width: 50px; }
+
+.rodape-textos { text-align: left; }
+
+.rodape-textos h2 { font-size: 24px; }
+
+.rodape-textos p {
+  font-size: 14px;
+  color: #2f86d6;
+}
+
+.rodape .container p {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.desenvolvedor {
+  margin-top: 50px;
+  background-color: #f1f3f7;
+  padding: 20px;
+  font-size: 14px;
+}
+
+.desenvolvedor span {
+  color: #2f86d6;
+  font-weight: 700;
+}
+
+/* ================= TABELA DE PREÇOS ================= */
+.tabela-precos {
+  padding: 100px 0;
+  background-color: #fff;
+}
+
+/* (estrutura textual conforme HTML da tabela) */
+.tabela-precos table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+}
+
+.tabela-precos th,
+.tabela-precos td {
+  padding: 15px;
+  font-size: 16px;
+  text-align: center;
+}
+
+.tabela-precos th {
+  background-color: #f1f3f7;
+}
+
+.tabela-precos td:first-child {
+  background-color: #f1f3f7;
+  text-align: left;
+  font-weight: 500;
+}
+
+.bullet {
+  color: #2f86d6;
+  font-size: 20px;
+}
+
+/* ================= RODAPÉ HOME ================= */
+.rodape {
+  background-color: #fff;
+  padding: 100px 0 0;
+  text-align: center;
+}
+
+.logo-rodape {
+  width: 50px;
+  margin-bottom: 10px;
+}
+
+.rodape h2 {
+  font-size: 32px;
+}
+
+.rodape p {
+  font-size: 16px;
+  margin: 5px 0;
+}
+
+.desenvolvedor {
+  background-color: #f1f3f7;
+  padding: 20px 0;
+  margin-top: 40px;
+  text-align: center;
+}
+
+.desenvolvedor span {
+  color: #2f86d6;
+}
+
+
+/* ================= RODAPÉ - LOGO + TEXTO ================= */
+.rodape-marca {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.rodape-textos {
+  text-align: left;
+}
+
+.rodape-precos .rodape-textos h2 {
+  color: #000;
+  font-size: 32px;
+}
+
+.rodape-precos .rodape-textos p {
+  color: #fff;
+  font-size: 16px;
+}
+
+.rodape-textos h2 {
+  font-size: 32px;
+  color: #000;
+}
+
+.rodape-textos p {
+  font-size: 16px;
+  color: #2f86d6;
+}
+
+.rodape-precos .logo-rodape {
+  width: 50px;
+}
+
+.rodape-precos .copyright {
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* ================= RODAPÉ PREÇOS ================= */
+.rodape-precos {
+  background-color: #2f86d6;
+  padding: 50px 0 0;
+  color: #fff;
+}
+
+.rodape-precos p {
+  color: #fff;
+}
+
+.rodape-precos .desenvolvedor {
+  background-color: #fff;
+  color: #000;
+}
+
+/* ================= RESPONSIVIDADE ================= */
+
+/* TABLET */
+@media (max-width: 1024px) {
+
+  .container {
+    width: 90%;
+  }
+
+  .tabela-home {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .plano {
+    width: 45%;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+
+  .topo-flex {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  nav a {
+    margin: 0;
+  }
+
+  .banner {
+    padding: 100px 0;
+  }
+
+  .banner-flex {
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .anuncio-flex {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .botao {
+    justify-content: center;
+    width: 100%;
+  }
+
+  .info-cards {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .card {
+    width: 100%;
+  }
+
+  .card img {
+    width: 100px;
+  }
+
+  .tabela-home {
+    flex-direction: column;
+  }
+
+  .plano {
+    width: 100%;
+  }
+
+  .logo-rodape {
+    width: 220px;
+  }
+}
+
+/* ================= TABELA RESPONSIVA (MOBILE) ================= */
+@media (max-width: 768px) {
+
+  .tabela-precos table,
+  .tabela-precos thead,
+  .tabela-precos tbody,
+  .tabela-precos th,
+  .tabela-precos td,
+  .tabela-precos tr {
+    display: block;
+  }
+
+  .tabela-precos thead {
+    display: none;
+  }
+
+  .tabela-precos tr {
+    background: #fff;
+    margin-bottom: 30px;
+    border: 1px solid #f1f3f7;
+    padding: 15px;
+  }
+
+  .tabela-precos td {
+    text-align: right;
+    padding: 10px;
+    font-size: 15px;
+    border-bottom: 1px solid #f1f3f7;
+    position: relative;
+  }
+
+  .tabela-precos td::before {
+    content: attr(data-label);
+    position: absolute;
+    left: 10px;
+    font-weight: 600;
+    text-align: left;
+  }
+
+  .tabela-precos td:first-child {
+    background: #f1f3f7;
+    font-weight: 700;
+    text-align: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .rodape-marca {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .rodape-textos {
+    text-align: center;
+  }
+}
